@@ -12,7 +12,7 @@ import java.awt.Rectangle;
 
 public class GameWindow extends JFrame{
 
-    private static final String TITLE = "GameJava";
+    private static final String TITLE = "Ink Swarm Survivors";
     private static final String IMAGE = "/assets/Game-Logo.png";
     private static final int HEIGHT = 720;
     private static final int WIDTH = 1280;
