@@ -1,0 +1,29 @@
+# Java build output
+/out/
+/build/
+/target/
+*.class
+*.jar
+
+# Editor and IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
