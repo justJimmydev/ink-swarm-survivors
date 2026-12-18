@@ -27,3 +27,6 @@
 *.log
 .DS_Store
 Thumbs.db
+
+# Private game assets
+/assets/
