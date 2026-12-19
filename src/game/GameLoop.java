@@ -2,7 +2,8 @@ package game;
 
 import java.util.concurrent.locks.LockSupport;
 import rendering.GameCanvas;
-
+import game.math.Vector2D;
+import game.entities.allies.GameCharacter;
 
 public class GameLoop implements Runnable{
 
@@ -12,11 +13,13 @@ public class GameLoop implements Runnable{
     private static final long FIXEDUPDATE_INTERVAL_NANOS = NANOS_PER_SECOND / TARGET_UPS;
     private static final long UPDATE_INTERVAL_NANOS = NANOS_PER_SECOND / TARGET_FPS;
     private static boolean playing = true;
+
     private final GameCanvas canvas;
 
     public GameLoop(GameCanvas canvas){
         
         this.canvas = canvas;
+    
     }
 
     @Override
@@ -77,8 +80,7 @@ public class GameLoop implements Runnable{
     }
 
     private void fixedUpdate(){
-
-
+        
     }
 
     private void update(){
@@ -87,6 +89,5 @@ public class GameLoop implements Runnable{
 
     private void render(){
         
-        canvas.render();
     }
 }

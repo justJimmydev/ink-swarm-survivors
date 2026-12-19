@@ -4,6 +4,7 @@ import java.awt.Canvas;
 import java.awt.Color;
 import java.awt.image.BufferStrategy;
 import java.awt.Graphics;
+import game.math.Vector2D;
 
 public class GameCanvas extends Canvas{
 
@@ -13,8 +14,8 @@ public class GameCanvas extends Canvas{
     private static final int BACKGROUND_WIDTH = 1280;
     private static final int BACKGROUND_HEIGHT = 720;
 
-    private static final int OBJECT_WIDTH = 85;
-    private static final int OBJECT_HEIGHT = 85;
+    private static final int CHARACTER_WIDTH = 85;
+    private static final int CHARACTER_HEIGHT = 85;
 
     public GameCanvas(){
         
@@ -25,7 +26,7 @@ public class GameCanvas extends Canvas{
         createBufferStrategy(numBuffers);
     }
 
-    public void render(){
+    public void render(Vector2D vector){
 
         BufferStrategy bufferStrat = getBufferStrategy();
         Graphics graphic = bufferStrat.getDrawGraphics();
@@ -37,11 +38,11 @@ public class GameCanvas extends Canvas{
         graphic.fillRect(xPosition, yPosition, BACKGROUND_WIDTH, BACKGROUND_HEIGHT);
 
    
-        xPosition = 100;
-        yPosition = 120;
+        int characterXPosition = (int) vector.getX();
+        int characterYPosition = (int) vector.getY();
 
         graphic.setColor(OBJECT_COLOR);
-        graphic.fillRect(xPosition, yPosition, OBJECT_WIDTH, OBJECT_HEIGHT);
+        graphic.fillRect(characterXPosition, characterYPosition, CHARACTER_WIDTH, CHARACTER_HEIGHT);
 
         graphic.dispose();
         bufferStrat.show();

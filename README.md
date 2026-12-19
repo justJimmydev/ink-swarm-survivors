@@ -1,65 +1,48 @@
 # Ink Swarm Survivors
 
-Ink Swarm Survivors is an experimental 2D, anime-inspired, top-down arena survival action RPG built from scratch with Java 21, without an external game engine.
+Ink Swarm Survivors is a 2D anime-inspired survival action RPG that I'm developing from scratch using Java 21.
 
-Survive endless waves of enemies, earn points for defeating them, and compete for the highest score on a planned online leaderboard. The game aims to use mathematically defined vector graphics for its characters and animations.
+The main idea is to survive waves of enemies, fight bosses, unlock new characters and try to reach the highest score possible.
 
-## Development status
+## Current development
 
-**Early prototype** — the game window, game loop and basic rendering are implemented. The current build displays a test rectangle; playable combat, characters and online features are not implemented yet.
+The game is still in a very early stage of development.
 
-### Implemented
+What's implemented so far:
 
-- [x] Game window and canvas
-- [x] Fixed-timestep game loop (target: 60 updates per second)
-- [x] Independent frame timing (current cap: 165 FPS)
-- [x] FPS and UPS monitoring
-- [x] Double-buffered rendering
+[x] Game window and canvas
+[x] Game loop with fixed and variable updates
+[x] FPS and UPS monitoring
+[x] Double buffering
+[x] Custom generic ArrayList
+[x] Basic 2D vector operations
+[x] Character stats
+[x] Player and character selection
+[x] Basic game world structure
 
-### Planned
+## What I want to implement
 
-- [ ] Player movement and keyboard input
-- [ ] Collision detection and combat
-- [ ] Enemy types and continuous spawning
-- [ ] Health, scoring, game over and restart
-- [ ] Programmatically rendered vector-based anime characters and animations
-- [ ] Frame rate settings
-- [ ] Online leaderboard, backend API and relational database
+[ ] Isometric graphics
+[ ] Anime characters and animations generated through code
+[ ] Different characters, weapons and abilities
+[ ] Enemy waves and boss fights
+[ ] Character progression and inventory
+[ ] Singleplayer and co-op multiplayer
+[ ] Online leaderboard
 
-## Requirements
+I want to generate the graphics through Java code instead of using traditional sprites. I don't know yet how far I can take this approach, but it's something I want to experiment with.
 
-- JDK 21
-- A desktop environment that supports Java AWT/Swing
+## Technologies
 
-## Build and run
+- Java 21
+- Java AWT/Swing
+- Java2D
+- Git
 
-From the repository root on Linux or macOS:
+I'm currently developing the game on Linux without Maven, Gradle or an external game engine.
 
-```sh
-mkdir -p out
-javac -d out src/game/*.java src/window/*.java src/rendering/*.java && cp -r assets out/ && java -cp out game.Main
-```
+## Note
 
-No external libraries or game engine are required for the current prototype.
+This is a personal learning project and my first attempt at developing a game from scratch.
 
-## Project structure
-
-```text
-assets/          Game resources
-src/
-  game/          Entry point and game loop
-  rendering/     Canvas and rendering
-  window/        Window management
-```
-
-## Learning objectives
-
-This project explores computer science concepts through game development:
-
-- Object-oriented programming and software architecture
-- Algorithms and data structures
-- Linear algebra, geometry and computer graphics
-- Concurrency and performance optimization
-- Relational databases, networking and IT security
-
-The backend, database and online leaderboard are planned for later development stages.
+A lot of things will probably change during development as I learn more and find better ways to implement them.
