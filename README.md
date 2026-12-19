@@ -10,15 +10,15 @@ The game is still in a very early stage of development.
 
 What's implemented so far:
 
-[x] Game window and canvas
-[x] Game loop with fixed and variable updates
-[x] FPS and UPS monitoring
-[x] Double buffering
-[x] Custom generic ArrayList
-[x] Basic 2D vector operations
-[x] Character stats
-[x] Player and character selection
-[x] Basic game world structure
+[ x ] Game window and canvas
+[ x ] Game loop with fixed and variable updates
+[ x ] FPS and UPS monitoring
+[ x ] Double buffering
+[ x ] Custom generic ArrayList
+[ x ] Basic 2D vector operations
+[ x ] Character stats
+[ x ] Player and character selection
+[ x ] Basic game world structure
 
 ## What I want to implement
 
