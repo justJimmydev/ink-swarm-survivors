@@ -10,25 +10,25 @@ The game is still in a very early stage of development.
 
 What's implemented so far:
 
-[ x ] Game window and canvas
-[ x ] Game loop with fixed and variable updates
-[ x ] FPS and UPS monitoring
-[ x ] Double buffering
-[ x ] Custom generic ArrayList
-[ x ] Basic 2D vector operations
-[ x ] Character stats
-[ x ] Player and character selection
-[ x ] Basic game world structure
+- [x] Game window and canvas
+- [x] Game loop with fixed and variable updates
+- [x] FPS and UPS monitoring
+- [x] Double buffering
+- [x] Custom generic ArrayList
+- [x] Basic 2D vector operations
+- [x] Character stats
+- [x] Player and character selection
+- [x] Basic game world structure
 
 ## What I want to implement
 
-[ ] Isometric graphics
-[ ] Anime characters and animations generated through code
-[ ] Different characters, weapons and abilities
-[ ] Enemy waves and boss fights
-[ ] Character progression and inventory
-[ ] Singleplayer and co-op multiplayer
-[ ] Online leaderboard
+- [ ] Isometric graphics
+- [ ] Anime characters and animations generated through code
+- [ ] Different characters, weapons and abilities
+- [ ] Enemy waves and boss fights
+- [ ] Character progression and inventory
+- [ ] Singleplayer and co-op multiplayer
+- [ ] Online leaderboard
 
 I want to generate the graphics through Java code instead of using traditional sprites. I don't know yet how far I can take this approach, but it's something I want to experiment with.
 
